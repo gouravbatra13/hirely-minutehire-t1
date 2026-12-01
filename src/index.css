@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --hirely-ink: #1c2035;
+  --hirely-white: #ffffff;
+  --hirely-surface: #f9f9f9;
+  --hirely-border: #f3f3f7;
+  --hirely-border-strong: #e7e8ef;
+  --hirely-lime: #a4ff79;
+  --hirely-mint: #ddffcd;
+  --hirely-muted: #5f616c;
+  --hirely-slate: #525866;
+  --hirely-subtle: #91939f;
+  --hirely-footer-link: #a5a5a5;
+  --hirely-shadow-soft: 0 14px 20px 0 rgba(28, 32, 53, 0.06);
+  --hirely-shadow-dash: 0 -24px 80px rgba(28, 32, 53, 0.1), 0 18px 60px rgba(28, 32, 53, 0.08);
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-display);
+  background: var(--hirely-white);
+  color: var(--hirely-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font-family: inherit;
+}
